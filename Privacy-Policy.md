@@ -10,7 +10,7 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 **Information Collection and Use**
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to photos. The information that I request will be retained on your device and is not collected by me in any way.
+Photos taken by the app are stored locally on your device and are not collected by me in any way. Uninstalling the app will delete all photos taken by the app. 
 
 The app does use third party services that may collect information used to identify you.
 
